@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Display 屬性範例</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+
+        /* Block元素 */
+        .block-container {
+            background-color: #e0e0e0;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        .block-item {
+            display: block;
+            background-color: #3498db;
+            color: white;
+            padding: 10px;
+            margin: 10px 0;
+            width: 300px;
+        }
+
+        /* Inline元素 */
+        .inline-container {
+            background-color: #e0e0e0;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        .inline-item {
+            display: inline;
+            background-color: #2ecc71;
+            color: white;
+            padding: 5px;
+            margin: 0 5px;
+        }
+
+        /* Inline-Block元素 */
+        .inline-block-container {
+            background-color: #e0e0e0;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        .inline-block-item {
+            display: inline-block;
+            background-color: #9b59b6;
+            color: white;
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            text-align: center;
+            line-height: 100px;
+        }
+
+        /* None元素 */
+        .none-example {
+            display: none;
+            background-color: #e74c3c;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Display屬性範例</h1>
+
+    <h2>Block元素</h2>
+    <div class="block-container">
+        <div class="block-item">第一個Block元素</div>
+        <div class="block-item">第二個Block元素</div>
+    </div>
+
+    <h2>Inline元素</h2>
+    <div class="inline-container">
+        <span class="inline-item">第一個Inline元素</span>
+        <span class="inline-item">第二個Inline元素</span>
+    </div>
+
+    <h2>Inline-Block元素</h2>
+    <div class="inline-block-container">
+        <div class="inline-block-item">1</div>
+        <div class="inline-block-item">2</div>
+        <div class="inline-block-item">3</div>
+    </div>
+
+    <h2>Display: None 元素</h2>
+    <div class="none-example">
+        這個元素會被完全隱藏
+    </div>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>網站佈局 Display 屬性範例</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Header - Block元素 */
+        .header {
+            display: block;
+            background-color: #3498db;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Navigation - Inline-Block元素 */
+        .nav {
+            background-color: #2c3e50;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .nav-item {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        .nav-item a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            transition: background-color 0.3s;
+        }
+
+        .nav-item a:hover {
+            background-color: #34495e;
+        }
+
+        /* Main Content - Block和Inline-Block混合 */
+        .main-content {
+            display: block;
+            padding: 20px;
+            display: flex;
+        }
+
+        .sidebar {
+            display: block;
+            width: 250px;
+            background-color: #ecf0f1;
+            padding: 15px;
+            margin-right: 20px;
+        }
+
+        .content {
+            display: block;
+            flex-grow: 1;
+        }
+
+        .content-card {
+            display: inline-block;
+            width: calc(50% - 10px);
+            margin: 10px 5px;
+            padding: 15px;
+            background-color: #e74c3c;
+            color: white;
+            vertical-align: top;
+        }
+
+        /* Footer - Block元素 */
+        .footer {
+            display: block;
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* 隱藏元素示範 */
+        .hidden-content {
+            display: none;
+        }
+
+        /* 響應式設計 */
+        @media screen and (max-width: 768px) {
+            .main-content {
+                flex-direction: column;
+            }
+
+            .sidebar, 
+            .content-card {
+                width: 100%;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header - Block元素 -->
+    <header class="header">
+        <h1>我的網站</h1>
+    </header>
+
+    <!-- Navigation - Inline-Block元素 -->
+    <nav class="nav">
+        <div class="nav-item"><a href="#">首頁</a></div>
+        <div class="nav-item"><a href="#">關於</a></div>
+        <div class="nav-item"><a href="#">服務</a></div>
+        <div class="nav-item"><a href="#">聯絡</a></div>
+    </nav>
+
+    <!-- Main Content - Block和Inline-Block混合 -->
+    <main class="main-content">
+        <!-- Sidebar - Block元素 -->
+        <aside class="sidebar">
+            <h2>側邊欄</h2>
+            <p>這是一個側邊欄區域</p>
+        </aside>
+
+        <!-- Content Area - Inline-Block卡片 -->
+        <section class="content">
+            <div class="content-card">卡片 1</div>
+            <div class="content-card">卡片 2</div>
+            <div class="content-card">卡片 3</div>
+            <div class="content-card">卡片 4</div>
+        </section>
+    </main>
+
+    <!-- Footer - Block元素 -->
+    <footer class="footer">
+        © 2024 我的網站 版權所有
+    </footer>
+
+    <!-- 隱藏元素 - Display: None -->
+    <div class="hidden-content">
+        這是一個隱藏的內容區塊
+    </div>
+</body>
+</html>

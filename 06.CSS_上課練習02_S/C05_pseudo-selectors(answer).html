@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Pseudo Class Selectors</title>
+<style>
+/* Styles go here. */
+/* all li elements that are inside a header element. */
+header li {
+  list-style: none;
+}
+
+/* unvisited and visited link */
+a:link, a:visited {
+  text-decoration: none;
+  background-color: green;
+  border: 1px solid blue;
+  color: black;
+  display: block;
+  width: 200px;
+  text-align: center;
+  margin-bottom: 1px;
+}
+/* mouse over and selected link */
+a:hover, a:active {
+  background-color: red;
+  color: rgb(150, 22, 150);
+}
+
+
+</style>
+</head>
+<body>
+<h1>Pseudo Class Selectors</h1>
+
+<header>
+  <ul>
+    <li><a href="/">Home</a></li>
+    <li><a href="http://www.google.com/" target="_blank">Google</a></li>
+    <li><a href="http://www.facebook.com/" target="_blank">Facebook Fan Page</a></li>
+  </ul>
+</header>
+
+</body>
+</html>

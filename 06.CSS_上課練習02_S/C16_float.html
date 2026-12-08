@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>My HTML page</title>
+    <style>
+    body {
+      background-color: #4abdac;
+      color: #ffffff;
+      font-family: Georgia, serif;
+    }
+    header {
+      background-color: #f7b733;
+      height: 75px;
+    }
+    h1 {
+      padding: 15px;
+    }
+    /* 讓 h2 folat right*/
+    h2 {
+      float: right;
+    }
+    #navigation {
+      height: 30px;
+      width: 50%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    /* 讓清單以 inline-block 方式呈現*/
+    #navigation li {
+       display: inline-block;
+       padding: 0 4px;
+    }
+    #navigation li:hover {
+      border-bottom: 1px #fc4a1a solid;
+
+    }
+    #content {
+      background-color: #dfdce3;
+      width: 70%;
+      margin: 0 auto;
+    }
+    div {
+      background-color: #fc4a1a;
+      width: 250px;
+      height: 150px;
+      padding: 10px;
+      margin: 20px;
+    }
+    /* 讓id為 topRight 和 bottomRight 的區塊 float right
+     */
+    #topRight, #bottomRight {
+      float: right;
+      margin: 0 20px;
+    }
+    </style>
+  </head>
+  <body>
+    <header>
+    <h2>welcome greeting subtitle</h2>
+    <h1>Homepage Title</h1>
+   </header>
+  <section id="navigation">
+   <ul>
+    <li>nav link 1</li>
+    <li>nav link 2</li>
+    <li>nav link 3</li>
+    <li>nav link 4</li>
+    </ul>
+   </section>
+   <section id="content">
+    <div id="topRight">
+    If your elements are still not exactly where you want them to be after adjusting the padding, margins and alignment, then you can try out the float property. The "float" property is one of the most powerful tools you can master when learning CSS.
+    </div>
+    <div id="topLeft">
+    Up until now, we haven't moved elements very far from wherever the web browser automatically places them, but as you've probably noticed this has left our page very left side heavy.
+    </div>
+    <div id="bottomRight">
+    The float property liberates an element from its automatic position and lifts it up to "float" on top of other elements in the direction you specify.  You can specify float either right, left or the default of none.
+    </div>
+    <div id="bottomLeft">
+    Elements underneath a floating object will automatically wrap themselves around the content. For example, if you float an image, the text underneath will wrap around it so that none of it is actually obscured underneath the image.
+    </div>
+   </section>
+  </body>
+</html>

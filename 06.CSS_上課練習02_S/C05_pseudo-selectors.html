@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Pseudo Class Selectors</title>
+<style>
+/* 範例說明*/
+a:link { color: blue; }          /* Unvisited links 未訪問過的連結 */
+a:visited { color: rgb(27, 212, 20); }     /* Visited links 已訪問過的連結*/
+a:hover { background: yellow; }  /* Hovered links 當 cursor (滑鼠指標) hover 在元素上時*/
+a:active { color: red; }         /* Active links 按下滑鼠按鈕並放開它之間的時間 */
+
+/* Styles go here. */
+/* all li elements that are inside a header element. */
+xxx {
+  list-style: none;
+}
+
+/* unvisited and visited link */
+xxx {
+  text-decoration: none;
+  background-color: green;
+  border: 1px solid blue;
+  color: black;
+  display: block;
+  width: 200px;
+  text-align: center;
+  margin-bottom: 1px;
+}
+/* mouse over and selected link */
+xxx {
+  background-color: red;
+  color: purple;
+}
+
+</style>
+</head>
+<body>
+<h1>Pseudo Class Selectors</h1>
+
+<header>
+  <ul>
+    <li><a href="/">Home</a></li>
+    <li><a href="http://www.google.com/" target="_blank">Google</a></li>
+    <li><a href="http://www.facebook.com/" target="_blank">Facebook Fan Page</a></li>
+  </ul>
+</header>
+
+</body>
+</html>
