@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPIRE × SNS-3 × Hypatia 官方資源</title>
+<meta name="claude:search" content="A mobile-friendly link page for an exhibition, reached by scanning a QR code. It lists the official SPIFFE/SPIRE ebook (Solving the Bottom Turtle) and the official websites and GitHub repositories of SPIRE, SNS-3 satellite network simulator, Hypatia LEO satellite simulator and ns-3. Ice-blue page with an orbit illustration and large tap-friendly link cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e3f3f8);--soft:light-dark(#3d5f6c,#9fc3cf);--card:light-dark(#ffffff,#0d3142);--line:light-dark(#b9dbe6,#1d4a5d);--hot:#ff2e7e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:0 18px 48px}
+header{padding:28px 0 8px}
+.tag{display:inline-block;font-size:14px;color:var(--soft);margin:0 0 10px}
+h1{font:700 clamp(32px,8vw,48px)/1.05 "Space Grotesk","Noto Sans TC",sans-serif;margin:0 0 12px}
+header p{margin:0;color:var(--soft);max-width:60ch}
+svg.orbit{display:block;width:100%;height:auto;margin:18px 0 6px}
+h2{font:700 22px/1.2 "Space Grotesk","Noto Sans TC",sans-serif;margin:36px 0 6px}
+.sub{margin:0 0 14px;color:var(--soft);font-size:15px}
+.book{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;align-items:center;background:var(--ink);color:var(--bg);border-radius:16px;padding:18px;text-decoration:none}
+.cover{aspect-ratio:3/4;border-radius:6px;background:var(--hot);color:#fff;display:flex;align-items:flex-end;padding:8px;font:700 13px/1.15 "Space Grotesk",sans-serif}
+.book b{display:block;font:700 20px/1.2 "Space Grotesk","Noto Sans TC",sans-serif}
+.book span{display:block;font-size:14px;opacity:.8;margin-top:4px}
+.book em{display:inline-block;font-style:normal;margin-top:10px;background:var(--hot);color:#fff;padding:8px 14px;border-radius:999px;font-weight:600;font-size:15px}
+.links{display:grid;gap:10px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:12px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none}
+.links a:hover,.links a:focus-visible{border-color:var(--hot)}
+a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.links b{display:block;font-weight:600}
+.links small{display:block;color:var(--soft);font-size:13px;overflow-wrap:anywhere}
+.links i{font-style:normal;color:var(--hot);font-size:20px;flex:none}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--soft);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="tag">通識課程「自主學習：自主探究」</p>
+<h1>SPIRE × SNS-3 × Hypatia<br>官方資源</h1>
+<p>本次實作使用的零信任身分框架與衛星網路模擬器，官方電子書與網站都在這裡。點選即可開啟。</p>
+<svg class="orbit" viewBox="0 0 700 220" aria-label="低軌衛星繞行地球示意圖" role="img">
+<path d="M-20 220 Q350 120 720 220" fill="currentColor" opacity=".12"/>
+<path d="M-20 160 Q350 20 720 160" fill="none" stroke="currentColor" stroke-dasharray="6 7" opacity=".45"/>
+<g fill="currentColor"><rect x="120" y="78" width="26" height="12" rx="2"/><rect x="108" y="81" width="10" height="6"/><rect x="148" y="81" width="10" height="6"/>
+<rect x="337" y="46" width="26" height="12" rx="2"/><rect x="325" y="49" width="10" height="6"/><rect x="365" y="49" width="10" height="6"/>
+<rect x="554" y="78" width="26" height="12" rx="2"/><rect x="542" y="81" width="10" height="6"/><rect x="582" y="81" width="10" height="6"/></g>
+<path d="M146 84 L337 52 M363 52 L554 84" stroke="#ff2e7e" stroke-width="2"/>
+<path d="M350 58 L350 176" stroke="#ff2e7e" stroke-width="2" stroke-dasharray="4 5"/>
+<circle cx="350" cy="180" r="6" fill="#ff2e7e"/>
+<text x="362" y="120" font-size="14" fill="currentColor" font-family="Inter,sans-serif">SVID · mTLS</text>
+<text x="200" y="58" font-size="13" fill="currentColor" opacity=".7" font-family="Inter,sans-serif">星間鏈路</text>
+</svg>
+</header>
+
+<h2>SPIRE 官方電子書</h2>
+<p class="sub">SPIFFE／SPIRE 社群出版的免費電子書，介紹工作負載身分與零信任。（PDF 約 24 MB，建議連 Wi-Fi 開啟）</p>
+<a class="book" href="https://spiffe.io/pdf/Solving-the-bottom-turtle-SPIFFE-SPIRE-Book.pdf">
+<div class="cover">Solving the Bottom Turtle</div>
+<div><b>Solving the Bottom Turtle</b><span>A SPIFFE Way to Establish Trust in Your Infrastructure via Universal Identity</span><em>開啟 PDF 電子書 ↗</em></div>
+</a>
+<div class="links" style="margin-top:10px">
+<a href="https://spiffe.io/book/"><div><b>電子書介紹頁</b><small>spiffe.io/book</small></div><i>↗</i></a>
+</div>
+
+<div id="list"></div>
+
+<footer>連結皆為各專案官方網站或官方 GitHub。整理日期：2026 年 12 月。</footer>
+</main>
+<script>
+{
+const groups=[
+ {t:'SPIFFE／SPIRE',d:'零信任工作負載身分框架，替每個服務自動核發短效憑證（SVID）。',l:[
+  ['SPIFFE／SPIRE 官方網站','https://spiffe.io/'],
+  ['SPIRE 官方 GitHub','https://github.com/spiffe/spire']]},
+ {t:'SNS-3',d:'ns-3 的衛星網路擴充模組（Satellite Network Simulator 3），由歐洲太空總署專案開發。',l:[
+  ['SNS-3 官方網站','https://www.sns3.org/'],
+  ['SNS-3 官方 GitHub','https://github.com/sns3/sns3-satellite']]},
+ {t:'Hypatia',d:'低軌衛星（LEO）網路模擬框架，發表於 ACM IMC 2020。',l:[
+  ['Hypatia 官方 GitHub','https://github.com/snkas/hypatia']]},
+ {t:'ns-3',d:'SNS-3 與 Hypatia 所使用的開源離散事件網路模擬器。',l:[
+  ['ns-3 官方網站','https://www.nsnam.org/']]}
+];
+document.getElementById('list').innerHTML=groups.map(g=>`<h2>${g.t}</h2><p class="sub">${g.d}</p><div class="links">${g.l.map(([n,u])=>`<a href="${u}"><div><b>${n}</b><small>${u.replace(/^https:\/\/(www\.)?/,'').replace(/\/$/,'')}</small></div><i>↗</i></a>`).join('')}</div>`).join('');
+}
+</script>
+</body>
+</html>
