@@ -1,170 +1,395 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
-<head>
-    <meta charset="UTF-8">
-    <title>蔡芳宇's Blog</title>
-</head>
-<body>
-    <!-- 頁頭區 -->
-    <header>
-        <h1>蔡芳宇 的個人部落格</h1>
-        <nav>
-            <a href="#section1">關於我</a>
-            <a href="#section2">工作經歷</a>
-            <a href="#section3">工作技能</a>
-            <a href="#section4">音樂作品</a>
-            <a href="#section5">影片作品</a>
-            <a href="#section6">圖片作品</a>
-            <a href="#section7">更多資訊</a>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="蔡芳宇的個人部落格" />
+        <meta name="author" content="蔡芳宇" />
+        <title>蔡芳宇's Blog</title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v5.15.3/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+        <style>
+            /* 中文字不需要大寫轉換，字距稍微放寬比較好讀 */
+            .section-heading { letter-spacing: 0.1em; }
+            /* 作品集圖片統一高度，避免參差不齊 */
+            .portfolio-item img { width: 100%; height: 260px; object-fit: cover; }
+            /* 工作經歷時間軸中間的年份圓圈 */
+            .timeline .timeline-image h4 { font-size: 1rem; margin-top: 50px; }
+            @media (min-width: 992px) {
+                .timeline .timeline-image h4 { font-size: 1.3rem; margin-top: 60px; }
+            }
+            .skill-stars { font-size: 1.5rem; }
+            .media-card { background: #fff; border-radius: 0.5rem; padding: 1.5rem; box-shadow: 0 0.25rem 1rem rgba(0,0,0,0.08); }
+            .map-wrap iframe { width: 100%; max-width: 800px; height: 450px; border: 0; border-radius: 0.5rem; }
+            /* 檸檬汽水廣告文案的文字框 */
+            .ad-copy-box { background: #fff; border: 2px solid #ffc800; border-radius: 0.75rem; padding: 2rem; box-shadow: 0 0.25rem 1rem rgba(0,0,0,0.08); }
+            .ad-copy-title { font-weight: 700; font-size: 1.15rem; margin-bottom: 0.5rem; }
+            .ad-copy { white-space: pre-line; font-size: 1.1rem; line-height: 1.9; margin-bottom: 1.5rem; }
+        </style>
+    </head>
+    <body id="page-top">
+        <!-- 導覽列 -->
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+            <div class="container">
+                <a class="navbar-brand" href="#page-top">蔡芳宇's Blog</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars ms-1"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto py-4 py-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="#section1">關於我</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#section2">工作經歷</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#section3">工作技能</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#section4">音樂作品</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#section5">影片作品</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#section6">圖片作品</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#section7">更多資訊</a></li>
+                    </ul>
+                </div>
+            </div>
         </nav>
-    </header>
-    
-    <!-- 主內容區 -->
-    <main>
-        <!-- 側邊欄補充資訊 -->
-        <aside style="width:30%; float:right;">
-            <blockquote>
-                <h3>學習小貼士</h3>
-                <p>記得提前預習課程內容，並查詢相關資料以加深理解。</p>
-            </blockquote>
-        </aside>
+
+        <!-- 頁頭區 -->
+        <header class="masthead">
+            <div class="container">
+                <div class="masthead-subheading">歡迎來到我的部落格！</div>
+                <div class="masthead-heading">蔡芳宇 的個人部落格</div>
+                <a class="btn btn-primary btn-xl" href="#section1">認識我</a>
+            </div>
+        </header>
 
         <!-- 個人介紹 -->
-        <article id="section1">
-            <header>
-                <h2>關於我</h2>
-                <p>在此部落格中，將分享我在工作上及生活中的點滴。</p>
-            </header>
-            <section>
-                <table cellspacing="20">
-                    <tr>
-                        <td><img src="assets/images/my_photo.png" alt="蔡芳宇照片" width="150" height="150"></td>
-                        <td><h1>蔡芳宇</h1><p>
-                            <strong><a href="https://www.ntue.edu.tw/?Lang=zh-tw">國立台北教育大學</a></strong>大學部學生</p></td>
-                    </tr>
-                </table>
-            </section>
-            <section>
-                <p>我是一位大學生，專注於<mark>課堂學習</mark> 和 <mark>C++ 程式設計</mark>。</p>
-                <p>此外，我也熱愛閱讀、遊玩線上電子遊戲、參觀展覽。</p>
-            </section>
-        </article>
+        <section class="page-section" id="section1">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading">關於我</h2>
+                    <h3 class="section-subheading text-muted">在此部落格中，將分享我在工作上及生活中的點滴。</h3>
+                </div>
+                <div class="row align-items-center justify-content-center">
+                    <div class="col-md-4 text-center mb-4 mb-md-0">
+                        <img class="rounded-circle img-fluid" src="assets/images/my_photo.png" alt="蔡芳宇照片" width="200" height="200" />
+                    </div>
+                    <div class="col-md-6 text-center text-md-start">
+                        <h3>蔡芳宇</h3>
+                        <p class="text-muted">
+                            <strong><a href="https://www.ntue.edu.tw/?Lang=zh-tw">國立台北教育大學</a></strong>大學部學生
+                        </p>
+                        <p>我是一位大學生，專注於<mark>課堂學習</mark> 和 <mark>C++ 程式設計</mark>。</p>
+                        <p>此外，我也熱愛閱讀、遊玩線上電子遊戲、參觀展覽。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <!-- 工作經歷介紹 -->
-        <article id="section2">
-            <header>
-                <h2>工作經歷</h2>
-            </header>
-            <section>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Dates</th>
-                            <th>Work</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>2023-2027</td>
-                            <td>國立台北教育大學資訊科學系學士</td>
-                        </tr>
-                        <tr>
-                            <td>2027-2029</td>
-                            <td>XXX大學碩士生</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </section>
-        </article>
+        <section class="page-section bg-light" id="section2">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading">工作經歷</h2>
+                    <h3 class="section-subheading text-muted">我的學習與工作歷程</h3>
+                </div>
+                <ul class="timeline">
+                    <li>
+                        <div class="timeline-image"><h4>2023<br />-<br />2027</h4></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>2023 - 2027</h4>
+                                <h4 class="subheading">國立台北教育大學資訊科學系學士</h4>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image"><h4>2027<br />-<br />2029</h4></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>2027 - 2029</h4>
+                                <h4 class="subheading">XXX大學碩士生</h4>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image"><h4>未完<br />待續</h4></div>
+                    </li>
+                </ul>
+            </div>
+        </section>
 
         <!-- 技能介紹 -->
-        <article id="section3">
-            <header>
-                <h2>工作技能</h2>
-            </header>
-            <section>
-                <table>
-                    <tr>
-                        <td>Java</td>
-                        <td>⭐</td>
-                    </tr>
-                    <tr>
-                        <td>C++</td>
-                        <td>⭐⭐⭐</td>
-                    </tr>
-                    <tr>
-                        <td>Python</td>
-                        <td>⭐</td>
-                    </tr>
-                </table>
-            </section>
-        </article>
+        <section class="page-section" id="section3">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading">工作技能</h2>
+                    <h3 class="section-subheading text-muted">我會使用的程式語言</h3>
+                </div>
+                <div class="row text-center">
+                    <div class="col-md-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fab fa-java fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Java</h4>
+                        <p class="skill-stars">⭐</p>
+                    </div>
+                    <div class="col-md-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fas fa-code fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">C++</h4>
+                        <p class="skill-stars">⭐⭐⭐</p>
+                    </div>
+                    <div class="col-md-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fab fa-python fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Python</h4>
+                        <p class="skill-stars">⭐</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <!-- 音樂作品介紹 -->
-        <article id="section4">
-            <h2>音訊介紹</h2>
-            <audio controls>
-                <!-- 改為你的作品 -->
-                <source src="assets/audio/鳳凰花開的那天.mp3" type="audio/mpeg">
-            </audio>
-            <audio controls>
-                <!-- 改為你的作品 -->
-                <source src="assets/audio/空靈樂.mp3" type="audio/mpeg">
-            </audio>
-        </article>
+        <section class="page-section bg-light" id="section4">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading">音樂作品</h2>
+                    <h3 class="section-subheading text-muted">音訊介紹</h3>
+                </div>
+                <div class="row justify-content-center text-center">
+                    <div class="col-md-5 mb-4">
+                        <div class="media-card">
+                            <h4 class="mb-3"><i class="fas fa-music text-primary me-2"></i>鳳凰花開的那天</h4>
+                            <audio controls class="w-100">
+                                <source src="assets/audio/鳳凰花開的那天.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                    <div class="col-md-5 mb-4">
+                        <div class="media-card">
+                            <h4 class="mb-3"><i class="fas fa-music text-primary me-2"></i>空靈樂</h4>
+                            <audio controls class="w-100">
+                                <source src="assets/audio/空靈樂.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <!-- 視訊作品介紹 -->
-        <article id="section5">
-            <h2>影片介紹</h2>
-            <video controls width="300">
-                <!-- 改為你的作品 -->
-                <source src="assets/video/皮克敏走路開花宣傳片_720p.mp4" type="video/mp4">
-            </video>
-        </article>
+        <section class="page-section" id="section5">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading">影片作品</h2>
+                    <h3 class="section-subheading text-muted">皮克敏走路開花宣傳片</h3>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <video controls class="w-100 rounded shadow">
+                            <source src="assets/video/皮克敏走路開花宣傳片_720p.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <!-- 圖片作品集介紹與描述 -->
-        <article id="section6">
-            <h2>AI生成作品集</h2>
-            <figure style="display:inline-block;">
-                <!-- 改為你的作品 -->
-                <img src="assets/images/礁島自然風.jpg" alt="礁島自然風" width="450">
-                <figcaption>礁島自然風</figcaption>
-            </figure>
-            <figure style="display:inline-block;">
-                <!-- 改為你的作品 -->
-                <img src="assets/images/礁島畢卡索風.jpg" alt="礁島畢卡索風" width="450">
-                <figcaption>礁島畢卡索風</figcaption>
-            </figure>
-            <figure style="display:inline-block;">
-                <!-- 改為你的作品 -->
-                <img src="assets/images/檸檬汽水.jpg" alt="檸檬汽水" width="450">
-                <figcaption>檸檬汽水</figcaption>
-                <p></p>
-            </figure>
-        </article>
+        <section class="page-section bg-light" id="section6">
+            <!-- 模板的作品集樣式是寫在 #portfolio 底下，所以這層要加 id="portfolio" -->
+            <div class="container" id="portfolio">
+                <div class="text-center">
+                    <h2 class="section-heading">AI生成作品集</h2>
+                    <h3 class="section-subheading text-muted">點擊圖片可放大查看</h3>
+                </div>
+                <!-- 作業一：礁島（兩種風格並列） -->
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 text-center mb-4">
+                        <!-- 字級 2rem：介於圖片標題(1.5rem)與區塊大標(2.5rem)之間 -->
+                        <h4 class="mb-3 text-start" style="font-size: 2rem;">prompt 產圖練習</h4>
+                        <p class="text-muted mb-0 text-start" style="font-size: 1.2rem; text-indent: 2em;">以「礁島」為固定主體，構思島上的海岸環境、
+                            動植物與建築特色，使用 Gemini（Nano Banana 模型）撰寫 prompt，並透過控制 prompt 中的風格描述，產出不同風格的圖片。
+                            左圖以<strong>寫實風格</strong>呈現礁島的整體景觀，右圖則以<strong>畢卡索立體派風格</strong>突顯島上的特色。</p>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-md-6 mb-4">
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal1">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid" src="assets/images/礁島自然風.jpg" alt="礁島自然風" />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">礁島自然風</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal2">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid" src="assets/images/礁島畢卡索風.jpg" alt="礁島畢卡索風" />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">礁島畢卡索風</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 作業二：檸檬汽水（另一份作業，排在下方） -->
+                <div class="row justify-content-center mt-5">
+                    <div class="col-lg-10 text-center mb-4">
+                        <h4 class="mb-3 text-start" style="font-size: 2rem;">從 AI 商品到廣告文案</h4>
+                        <p class="text-muted mb-0 text-start" style="font-size: 1.2rem; text-indent: 2em;">先用 prompt 控制 Gemini（Nano Banana 模型）生成一款「新商品」的產品圖片（檸檬汽水），再針對這項商品設計 prompt，讓 AI 生成產品介紹與推廣文案（如 slogan、社群貼文或廣告腳本），最後將商品圖片與廣告文案結合，整理成一份完整的廣告成品。</p>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-md-6 mb-4">
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal3">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid" src="assets/images/檸檬汽水.jpg" alt="檸檬汽水" />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">檸檬汽水</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 廣告文案文字框（white-space: pre-line 保留原本的換行） -->
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="ad-copy-box">
+<p class="ad-copy-title">【貼文內文】</p>
+<p class="ad-copy">🍋 一口微醺感？不，是夏日最純粹的清涼解渴！ ✨
+陽光曬過的午後，你需要的是這一瓶優雅與涼爽的完美結合。
+全新推出 Lemon Soda 檸檬氣泡水，用極簡透明玻璃瓶身，盛裝最極致的夏日爽快感！
+✨ 三大不可錯過的爽快特色：
+1️⃣ 真實檸檬鮮切入瓶 🍋 看得見的真實鮮切檸檬片，每一口都能品嚐到微酸帶甜的天然果肉口感，告別人工香精，給舌尖最純粹的果香體驗。
+2️⃣ 細緻氣泡，清爽可口 🫧
+黃金比例的高壓細緻氣泡，入口瞬間炸裂，瞬間帶走悶熱與疲憊，口感順暢不刺喉，極致清涼超解膩！
+3️⃣ 輕巧設計，隨時攜帶 🎒 採用精緻輕量化的透明玻璃瓶裝，不管是戶外野餐、辦公室下午茶，還是健身運動後補水，都能輕鬆帶著走，隨時隨地開啟質感生活。
+擺脫沉重負擔，享受輕盈氣泡體驗！
+不論是搭配餐點解膩，還是拍照打卡，Lemon Soda 都是你的最佳時尚配件 📸。
+👉 現在就點擊 Bio 連結選購，體驗一口入魂的清涼！</p>
+<p class="ad-copy-title">【貼文標籤 Hashtags】</p>
+<p class="ad-copy mb-0">#LemonSoda #檸檬氣泡水 #天然檸檬片 #清爽解渴 #氣泡水推薦 #輕巧易攜 #夏日必備 #質感生活 #飲料打卡 #氣泡飲料 #野餐必備</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
+        <!-- 更多資訊：地圖 -->
+        <section class="page-section" id="section7">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading">更多資訊</h2>
+                    <h3 class="section-subheading text-muted">國立台北教育大學位置</h3>
+                </div>
+                <div class="text-center map-wrap">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3615.2784024338266!2d121.54206247541927!3d25.02462437782254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442a908a8232611%3A0xeebfb2d71a5025c7!2z5ZyL56uL6Ie65YyX5pWZ6IKy5aSn5a24!5e0!3m2!1szh-TW!2stw!4v1731827435609!5m2!1szh-TW!2stw" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
 
-        <!-- 嵌入PDF文件 -->
-        <article id="section7">
-            <h2>更多資訊</h2>
-            <!-- 改為你的作品 -->
-            <embed src="assets/pdf/llm models.pdf" width="500" height="600">
-        </article>
+        <!-- 頁尾區 -->
+        <footer class="footer py-4">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 text-lg-start">
+                        聯絡我：<a href="mailto:s111216019@stu.ntue.edu.tw">s111216019@stu.ntue.edu.tw</a>
+                    </div>
+                    <div class="col-lg-6 text-lg-end">
+                        <time datetime="2026-12-17">最後更新日期：2026年12月17日</time>
+                    </div>
+                </div>
+            </div>
+        </footer>
 
-        <!-- 互動元素 -->
-        <details>
-            <summary>點擊查看學習提示</summary>
-            <p>建議攜帶筆記本與筆，方便隨時記錄課堂中的關鍵知識點與靈感。</p>
-        </details>
+        <!-- 作品集彈出視窗 -->
+        <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <h2>礁島自然風</h2>
+                                    <img class="img-fluid d-block mx-auto" src="assets/images/礁島自然風.jpg" alt="礁島自然風" />
+                                    <button class="btn btn-primary btn-xl" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-times me-1"></i>
+                                        關閉
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <h2>礁島畢卡索風</h2>
+                                    <img class="img-fluid d-block mx-auto" src="assets/images/礁島畢卡索風.jpg" alt="礁島畢卡索風" />
+                                    <button class="btn btn-primary btn-xl" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-times me-1"></i>
+                                        關閉
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <h2>檸檬汽水</h2>
+                                    <img class="img-fluid d-block mx-auto" src="assets/images/檸檬汽水.jpg" alt="檸檬汽水" />
+                                    <button class="btn btn-primary btn-xl" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-times me-1"></i>
+                                        關閉
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-        <!-- 加入地圖 -->
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3615.2784024338266!2d121.54206247541927!3d25.02462437782254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442a908a8232611%3A0xeebfb2d71a5025c7!2z5ZyL56uL6Ie65YyX5pWZ6IKy5aSn5a24!5e0!3m2!1szh-TW!2stw!4v1731827435609!5m2!1szh-TW!2stw" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>        
-    </main>
-    
-    <!-- 頁尾區 -->
-    <footer>
-        <p>聯絡我們：s111216019@stu.ntue.edu.tw</p>
-        <time datetime="2026-11-17">最後更新日期：2026年11月17日</time>
-    </footer>
-</body>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+    </body>
 </html>
